@@ -45,6 +45,7 @@ html,body{
     top: 50%;  
     transform: translatey(-50%); 
     font-size: 20px;
+    color: #05968a;
 }
 .input_box input{
     height: 100%;
